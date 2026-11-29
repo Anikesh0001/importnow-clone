@@ -1,22 +1,25 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ImportNow — Import Directly from China to India</title>
-<meta name="description" content="Sourcing, factory inspection, shipping and customs, handled end to end by a team with its own registered company in Shanghai. You choose the product. We bring it to your door.">
-<meta name="robots" content="noindex">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>ImportNow — Import directly from China. Without the guesswork.</title>
+<meta name="description" content="End-to-end imports from China to India: sourcing, factory inspection, shipping and customs, handled by a team with its own company in Shanghai." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
+<!-- scroll progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
 <!-- NAV -->
-<header class="nav" id="top">
-  <div class="wrap nav-in">
-    <a href="#home" class="logo">IMP<span class="o"><span></span></span>RTNOW</a>
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#home">IMP<span class="logo-o"></span>RTNOW</a>
     <nav class="links" id="links">
       <a href="#services">Services</a>
       <a href="#how">How it works</a>
@@ -25,239 +28,295 @@
       <a href="#blog">Blog</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a href="#contact" class="btn btn-dark nav-cta">Get a free quote</a>
-    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <div class="nav-right">
+      <a href="#contact" class="btn btn-dark btn-sm">Get a free quote</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
 
 <!-- HERO -->
 <section class="hero" id="home">
   <div class="wrap hero-grid">
-    <div class="hero-copy reveal">
-      <div class="badge"><span class="fl">🇨🇳</span> <span class="arrow">→</span> <span class="fl">🇮🇳</span> Trusted by 500+ Indian businesses</div>
-      <h1 class="h-xl">Import directly<br>from China.<br><span class="red">Without the<br>guesswork.</span></h1>
-      <p class="lead">Sourcing, factory inspection, shipping and customs, handled end to end by a team with its own company in Shanghai. You choose the product. We bring it to your door.</p>
-      <div class="hero-cta">
-        <a href="#contact" class="btn btn-dark">Get a free sourcing quote <span class="ar">→</span></a>
+    <div class="hero-copy">
+      <span class="badge reveal">🇨🇳 → 🇮🇳 &nbsp;Trusted by 500+ Indian businesses</span>
+      <h1 class="reveal">Import directly<br>from China.<br><span class="red">Without the<br>guesswork.</span></h1>
+      <p class="lead reveal">Sourcing, factory inspection, shipping and customs, handled end to end by a team with its own company in Shanghai. You choose the product. We bring it to your door.</p>
+      <div class="hero-cta reveal">
+        <a href="#contact" class="btn btn-dark">Get a free sourcing quote <span class="arr">→</span></a>
         <a href="#how" class="btn btn-ghost">See how it works</a>
       </div>
-      <div class="stats">
-        <div><b>256+</b><span>Businesses served</span></div>
-        <div><b>42K+</b><span>Community on socials</span></div>
-        <div><b>1 pc</b><span>MOQ on many products</span></div>
-        <div><b>Shanghai</b><span>Own registered company</span></div>
+      <div class="stats reveal">
+        <div class="stat"><b>500+</b><span>Businesses served</span></div>
+        <div class="stat"><b>83K+</b><span>Community on Instagram</span></div>
+        <div class="stat"><b>1 pc</b><span>MOQ on many products</span></div>
+        <div class="stat"><b>Shanghai</b><span>Own registered company</span></div>
       </div>
     </div>
+
     <div class="hero-globe reveal">
-      <div class="globe-glow">
-        <img src="assets/globe.png" alt="Globe showing shipping routes from China to India" class="globe" width="520" height="520">
-        <svg class="routes" viewBox="0 0 520 520" aria-hidden="true">
-          <path class="route" d="M150,250 C260,210 330,250 400,220"/>
-          <path class="route" d="M160,275 C270,300 340,280 410,275"/>
-          <path class="route" d="M165,300 C280,340 350,320 400,320"/>
+      <div class="globe-stage">
+        <div class="globe-glow"></div>
+        <div class="globe"><img src="assets/globe.png" alt="Earth centred on Asia showing China and India" /></div>
+        <svg class="routes" viewBox="0 0 560 560" aria-hidden="true">
+          <defs>
+            <linearGradient id="rg" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#ff3b2f" stop-opacity="0"/>
+              <stop offset="55%" stop-color="#ff3b2f" stop-opacity=".9"/>
+              <stop offset="100%" stop-color="#ffb199" stop-opacity="1"/>
+            </linearGradient>
+          </defs>
+          <path class="route" d="M470,250 C410,300 360,330 300,352"/>
+          <path class="route" d="M470,250 C430,330 380,370 318,392"/>
+          <path class="route" d="M452,214 C400,250 350,300 300,352"/>
         </svg>
-        <span class="chip cn" style="top:40%;left:76%">🇨🇳 Yiwu</span>
-        <span class="chip cn" style="top:48%;left:82%">🇨🇳 Shanghai</span>
-        <span class="chip cn" style="top:60%;left:80%">🇨🇳 Guangzhou</span>
-        <span class="chip in" style="top:55%;left:18%">🇮🇳 Nhava Sheva</span>
-        <span class="chip in" style="top:62%;left:34%">🇮🇳 Hyderabad</span>
-        <span class="chip in" style="top:70%;left:28%">🇮🇳 Chennai</span>
+        <span class="chip" style="top:33%;left:84%">🇨🇳 Yiwu</span>
+        <span class="chip" style="top:42%;left:86%">🇨🇳 Shanghai</span>
+        <span class="chip" style="top:52%;left:86%">🇨🇳 Guangzhou</span>
+        <span class="chip" style="top:52%;left:40%">🇮🇳 Nhava Sheva</span>
+        <span class="chip ring" style="top:57%;left:60%">🇮🇳 Hyderabad</span>
+        <span class="chip ring" style="top:64%;left:62%">🇮🇳 Chennai</span>
       </div>
     </div>
   </div>
 </section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Shenzhen <i>→</i> Siddipet</span><span>Guangzhou <i>→</i> Chennai</span><span>Shanghai <i>→</i> Nhava Sheva</span><span>Ningbo <i>→</i> Mumbai</span><span>Yiwu <i>→</i> Adilabad</span><span>Foshan <i>→</i> Hyderabad</span>
+    <span>Shenzhen <i>→</i> Siddipet</span><span>Guangzhou <i>→</i> Chennai</span><span>Shanghai <i>→</i> Nhava Sheva</span><span>Ningbo <i>→</i> Mumbai</span><span>Yiwu <i>→</i> Adilabad</span><span>Foshan <i>→</i> Hyderabad</span>
+  </div>
+</div>
 
 <!-- SERVICES -->
-<section class="sec" id="services">
+<section class="section" id="services">
   <div class="wrap">
-    <p class="eyebrow">— END-TO-END IMPORTS</p>
-    <h2 class="h-lg">One team from the <span class="red">factory floor</span> to your front door.</h2>
-    <p class="sub">Anyone can say they import from China. What you actually need is a smooth process, clear communication and a shipment that arrives safely.</p>
-    <div class="grid3 cards">
-      <article class="card reveal"><span class="ic">🔍</span><h3>Product sourcing</h3><p>We find verified manufacturers across Yiwu, Guangzhou, Shenzhen and Foshan, and negotiate prices on your behalf.</p></article>
-      <article class="card reveal"><span class="ic">📋</span><h3>Factory inspection</h3><p>Our team visits the factory in person. We check licences, samples and production capacity before you pay.</p></article>
-      <article class="card reveal"><span class="ic">🛡️</span><h3>Quality control</h3><p>Pre-shipment checks with photo and video reports, done before the container is sealed.</p></article>
-      <article class="card reveal"><span class="ic">🚢</span><h3>Shipping &amp; logistics</h3><p>Full-container and shared-container sea freight from Chinese ports, plus air cargo for urgent orders.</p></article>
-      <article class="card reveal"><span class="ic">📄</span><h3>Customs clearance</h3><p>Documentation, duties, GST and clearance at Indian ports. No surprises when the ship lands.</p></article>
-      <article class="card reveal"><span class="ic">🚚</span><h3>Doorstep delivery</h3><p>From the port straight to your shop, warehouse, villa or site, with the container unloaded on location.</p></article>
+    <span class="eyebrow reveal">— End-to-end imports</span>
+    <h2 class="reveal">One team from the <span class="red">factory floor</span> to your front door.</h2>
+    <p class="section-lead reveal">Anyone can say they import from China. What you actually need is a smooth process, clear communication and a shipment that arrives safely.</p>
+    <div class="grid-3">
+      <article class="card reveal"><div class="icon">⬚</div><h3>Product sourcing</h3><p>We find verified manufacturers across Yiwu, Guangzhou, Shenzhen and Foshan, and negotiate prices on your behalf.</p></article>
+      <article class="card reveal"><div class="icon">⬢</div><h3>Factory inspection</h3><p>Our team visits the factory in person. We check licences, samples and production capacity before you pay.</p></article>
+      <article class="card reveal"><div class="icon">◎</div><h3>Quality control</h3><p>Pre-shipment checks with photo and video reports, done before the container is sealed.</p></article>
+      <article class="card reveal"><div class="icon">⛴</div><h3>Shipping &amp; logistics</h3><p>Full-container and shared-container sea freight from Chinese ports, plus air cargo for urgent orders.</p></article>
+      <article class="card reveal"><div class="icon">▤</div><h3>Customs clearance</h3><p>Documentation, duties, GST and clearance at Indian ports. No surprises when the ship lands.</p></article>
+      <article class="card reveal"><div class="icon">⌂</div><h3>Doorstep delivery</h3><p>From the port straight to your shop, warehouse, villa or site, with the container unloaded on location.</p></article>
     </div>
   </div>
 </section>
 
-<!-- HOW IT WORKS -->
-<section class="sec alt" id="how">
-  <div class="wrap">
-    <p class="eyebrow">— HOW IT WORKS</p>
-    <h2 class="h-lg">Watch your order travel from <span class="red">China to India.</span></h2>
-    <p class="sub">Tell us the product. We shortlist verified manufacturers and get you real prices, not middleman quotes.</p>
-    <ol class="steps">
-      <li class="reveal"><span class="n">01</span><h3>You share the product</h3><p>Send a photo, link or sample. We confirm specs, quantity and your target price.</p></li>
-      <li class="reveal"><span class="n">02</span><h3>We source &amp; verify</h3><p>We shortlist factories, inspect them and send you real quotes with landed cost.</p></li>
-      <li class="reveal"><span class="n">03</span><h3>Produce &amp; quality-check</h3><p>You approve a sample. We QC before the container is sealed and shipped.</p></li>
-      <li class="reveal"><span class="n">04</span><h3>Ship, clear &amp; deliver</h3><p>Sea or air freight, customs cleared in India, delivered to your door.</p></li>
-    </ol>
+<!-- HOW IT WORKS — pinned shipping journey -->
+<section class="journey" id="how">
+  <div class="journey-sticky">
+    <div class="scene" id="scene">
+      <div class="sky"></div>
+      <div class="sea"><div class="shimmer"></div></div>
+      <div class="port port-china" id="portChina">
+        <svg class="crane" viewBox="0 0 220 220"><g fill="none" stroke="#d62828" stroke-width="7"><path d="M40 200V70M180 200V70M40 70H180M30 70l80-45 80 45"/><path d="M110 25v30"/></g><rect x="150" y="66" width="60" height="10" fill="#e03131"/><rect x="150" y="76" width="4" height="40" fill="#b02020"/></svg>
+        <div class="stack"><i style="background:#2b6cb0"></i><i style="background:#c53030"></i><i style="background:#2f855a"></i><i style="background:#d69e2e"></i><i style="background:#2b6cb0"></i><i style="background:#718096"></i></div>
+      </div>
+      <div class="port port-india" id="portIndia">
+        <svg class="crane" viewBox="0 0 220 220"><g fill="none" stroke="#777" stroke-width="7"><path d="M40 200V70M180 200V70M40 70H180M30 70l80-45 80 45"/></g></svg>
+        <div class="stack india"><i style="background:#c53030"></i><i style="background:#2f855a"></i><i style="background:#2b6cb0"></i><i style="background:#d69e2e"></i></div>
+      </div>
+      <div class="ship" id="ship">
+        <svg viewBox="0 0 320 150">
+          <rect x="92" y="54" width="150" height="26" rx="3" fill="#2b6cb0"/>
+          <rect x="92" y="30" width="150" height="26" rx="3" fill="#c53030"/>
+          <rect x="110" y="8" width="112" height="24" rx="3" fill="#2f855a"/>
+          <rect x="130" y="54" width="40" height="26" fill="#d69e2e" opacity=".9"/>
+          <rect x="180" y="30" width="40" height="26" fill="#718096" opacity=".9"/>
+          <rect x="56" y="34" width="34" height="46" rx="3" fill="#f7fafc" stroke="#cbd5e0"/>
+          <path d="M40 80 H300 L278 126 H70 Z" fill="#141414"/>
+          <text x="172" y="112" text-anchor="middle" fill="#fff" font-family="Sora, sans-serif" font-weight="700" font-size="16" letter-spacing="1">IMPORTNOW</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="journey-overlay">
+      <div class="wrap">
+        <span class="eyebrow light">— How it works</span>
+        <h2 class="journey-title">Watch your order<br>travel from China to<br>India.</h2>
+        <div class="step-card" id="stepCard">
+          <span class="step-num" id="stepNum">1</span>
+          <div><h3 id="stepTitle">Source the right factory</h3><p id="stepBody">Tell us the product. We shortlist verified manufacturers and get you real prices, not middleman quotes.</p></div>
+        </div>
+      </div>
+      <div class="live-pill"><span class="dot"></span> Live shipment view</div>
+    </div>
+
+    <div class="voyage">
+      <div class="voyage-end"><span class="flag">🇨🇳</span><div><b>Shanghai</b><span>Origin port</span></div></div>
+      <div class="voyage-track"><div class="voyage-fill" id="voyageFill"></div><div class="voyage-ship" id="voyageShip">⛴</div></div>
+      <div class="voyage-end right"><div><b>Chennai</b><span>Destination</span></div><span class="flag">🇮🇳</span></div>
+      <div class="voyage-day"><b id="dayCount">Day 0</b></div>
+    </div>
   </div>
 </section>
 
 <!-- INDUSTRIES -->
-<section class="sec" id="industries">
+<section class="section" id="industries">
   <div class="wrap">
-    <p class="eyebrow">— WHAT WE IMPORT</p>
-    <h2 class="h-lg">China has a market for every industry. <span class="muted">We know each one.</span></h2>
-    <p class="sub">Each industry has its own manufacturing hub. We take you straight to the source.</p>
-    <div class="grid3 inds">
-      <article class="ind reveal"><span class="ic">🛋️</span><h3>Furniture &amp; interiors</h3><p>Foshan &amp; Guangzhou — sofas, dining sets, office and outdoor.</p></article>
-      <article class="ind reveal"><span class="ic">💡</span><h3>Electronics &amp; tech</h3><p>Shenzhen — gadgets, accessories, LED screens and components.</p></article>
-      <article class="ind reveal"><span class="ic">🛵</span><h3>EV &amp; automotive</h3><p>Scooters, e-bikes, car LED lights and spare parts.</p></article>
-      <article class="ind reveal"><span class="ic">🔆</span><h3>Lighting</h3><p>Zhongshan — decorative, commercial and architectural lighting.</p></article>
-      <article class="ind reveal"><span class="ic">🛒</span><h3>Supermarket &amp; general goods</h3><p>Yiwu — the world's largest small-commodity market.</p></article>
-      <article class="ind reveal"><span class="ic">⚙️</span><h3>Machinery &amp; automation</h3><p>Packaging, printing and manufacturing machines for your plant.</p></article>
+    <span class="eyebrow reveal">— What we import</span>
+    <h2 class="reveal">China has a market for every industry. <span class="red">We know each one.</span></h2>
+    <p class="section-lead reveal">Each industry has its own manufacturing hub. We take you straight to the source.</p>
+    <div class="grid-3">
+      <article class="ind reveal"><span class="hub">🇨🇳 Foshan hub</span><h3>Furniture &amp; interiors</h3><ul><li>Complete home &amp; office furniture</li><li>Office desks and executive chairs</li><li>Banquet hall and hotel fit-outs</li></ul><div class="ind-tag">Height-adjustable desk from ₹45,000 · MOQ 1</div></article>
+      <article class="ind reveal"><span class="hub">🇨🇳 Shenzhen hub</span><h3>Electronics &amp; tech</h3><ul><li>LED screens and digital signage</li><li>Mobile accessories in bulk</li><li>Power-bank rental kiosks</li></ul><div class="ind-tag">Business ideas India doesn't have yet</div></article>
+      <article class="ind reveal"><span class="hub">🇨🇳 Guangzhou hub</span><h3>EV &amp; automotive</h3><ul><li>Electric scooters as kits for assembly in India</li><li>Battery cells sourced separately</li><li>Car LED lights with your own brand</li></ul><div class="ind-tag">Car LED private label · MOQ 500</div></article>
+      <article class="ind reveal"><span class="hub">🇨🇳 Guzhen hub</span><h3>Lighting</h3><ul><li>Decorative and architectural lighting</li><li>Commercial LED fixtures</li><li>Custom designs for projects</li></ul><div class="ind-tag">Direct from the lighting capital of China</div></article>
+      <article class="ind reveal"><span class="hub">🇨🇳 Yiwu hub</span><h3>Supermarket &amp; general goods</h3><ul><li>Complete store stock in one container</li><li>Home, kitchen, toys and gifts</li><li>Choose products over video call</li></ul><div class="ind-tag">World's largest small-goods market</div></article>
+      <article class="ind reveal"><span class="hub">🇨🇳 Pan-China</span><h3>Machinery &amp; automation</h3><ul><li>Production and packaging machines</li><li>Smart vending and robotic kiosks</li><li>Spares and after-sales support</li></ul><div class="ind-tag">Tell us the machine, we find the factory</div></article>
     </div>
   </div>
 </section>
 
-<!-- LICENCE -->
-<section class="sec dark" id="licence">
+<!-- LICENCE (dark) -->
+<section class="section dark licence">
   <div class="wrap licence-grid">
-    <div class="reveal">
-      <p class="eyebrow light">— THE DIFFERENCE</p>
-      <h2 class="h-lg light">Many claim an office in China. <span class="red">We have the licence.</span></h2>
-      <p class="sub light">ImportNow operates through its own registered company in Shanghai, Shanghai Shengqiao Chain Trading Co., Ltd. That means we can sign contracts with factories, pay suppliers locally and stand behind every order.</p>
-      <ul class="ticks light">
-        <li>Legally sign contracts directly with factories</li>
-        <li>Pay suppliers in RMB, locally, on your behalf</li>
-        <li>On-ground team for inspection &amp; QC</li>
+    <div>
+      <span class="eyebrow light reveal">— The difference</span>
+      <h2 class="reveal">Many claim an office in China. <span class="red">We have the licence.</span></h2>
+      <p class="section-lead light reveal">Importnow operates through its own registered company in Shanghai: <b>Shanghai Shengqiao Chain Trading Co., Ltd.</b> This means we can sign contracts with factories, pay suppliers locally and stand behind every order.</p>
+      <ul class="ticks reveal">
+        <li><b>Registered business licence</b> filed in Shanghai, China</li>
+        <li><b>Chinese company bank account</b> so payments reach the factory, not a middleman</li>
+        <li><b>Team on the ground</b> for factory visits, quality checks and market trips</li>
+        <li><b>Indian founder on both sides</b> — talk to us in Telugu, Hindi or English</li>
       </ul>
     </div>
     <div class="licence-card reveal">
-      <div class="lc-top"><span class="seal">✓</span> Registered Business Licence</div>
-      <div class="lc-name">上海晟桥连锁贸易有限公司</div>
-      <div class="lc-sub">Shanghai Shengqiao Chain Trading Co., Ltd.</div>
-      <div class="lc-row"><span>Registered capital</span><b>¥1,000,000</b></div>
-      <div class="lc-row"><span>Location</span><b>Shanghai, China</b></div>
-      <div class="lc-row"><span>Status</span><b class="ok">Active</b></div>
+      <div class="licence-doc">
+        <span class="licence-cn">营业执照</span>
+        <span class="licence-sub">Business Licence</span>
+        <div class="licence-lines"><i></i><i></i><i></i><i style="width:60%"></i></div>
+        <div class="licence-seal">公司</div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- CHINA TRIPS -->
-<section class="sec alt" id="trips">
+<!-- TRIPS -->
+<section class="section" id="trips">
   <div class="wrap">
-    <p class="eyebrow">— CHINA TRIPS</p>
-    <h2 class="h-lg">Your business trip doesn't have to feel like <span class="red">work.</span></h2>
-    <p class="sub">Guided trips to the Canton Fair, wholesale markets and factories you choose. Our clients often tell us it felt like a personal trip, not a business tour.</p>
+    <span class="eyebrow reveal">— Business trips to China</span>
+    <h2 class="reveal">Your business trip doesn't have to <span class="red">feel like work.</span></h2>
+    <p class="section-lead reveal">Guided trips to the Canton Fair, wholesale markets and factories you choose. Our clients often tell us it felt like a personal trip, not a business tour.</p>
     <div class="trips-grid">
-      <div class="trip-card reveal">
+      <div class="trip-hero reveal">
+        <span class="hub light">Canton Fair · Guangzhou</span>
         <h3>Meet factories face to face. We handle everything else.</h3>
-        <p>Hotels, local travel, translators and factory appointments, all arranged. You focus on the products.</p>
+        <p>Walk the world's biggest trade fair with a guide who speaks the language, then visit the factories you shortlist.</p>
+        <div class="trip-tags"><span>Guangzhou</span><span>Shenzhen</span><span>Yiwu</span><span>Foshan</span><span>Macau</span><span>Glass bridge</span></div>
       </div>
-      <div class="trip-card light-card reveal">
-        <h3>What's included</h3>
-        <ul class="ticks">
-          <li>Airport pickup &amp; hotel booking</li>
-          <li>Translator &amp; dedicated guide</li>
-          <li>Factory &amp; market appointments</li>
-          <li>Local transport throughout</li>
-        </ul>
-      </div>
-      <div class="trip-card light-card reveal">
-        <h3>Next departures</h3>
-        <ul class="departs">
-          <li><span>Canton Fair · Guangzhou</span><b>Apr 2026</b></li>
-          <li><span>Yiwu Market Tour</span><b>May 2026</b></li>
-          <li><span>Shenzhen Electronics</span><b>Jun 2026</b></li>
-        </ul>
-        <a href="#contact" class="btn btn-dark sm">Join a trip</a>
+      <div class="trip-side">
+        <div class="card reveal"><h4>What's included</h4><ul class="incl"><li>Visa guidance &amp; travel</li><li>Hotels close to the fair</li><li>Indian food daily: veg &amp; Jain</li><li>Guides &amp; translators</li><li>Factory visits you choose</li><li>Sightseeing between markets</li></ul></div>
+        <div class="card reveal"><h4>Next departures</h4><div class="dep"><div><b>Spring</b><span>Canton Fair · April</span></div><div><b>Autumn</b><span>Canton Fair · October</span></div></div><a href="#contact" class="btn btn-dark btn-sm full">Join the next trip →</a></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CASE STUDIES -->
-<section class="sec" id="work">
+<!-- WORK -->
+<section class="section" id="work">
   <div class="wrap">
-    <p class="eyebrow">— RECENT WORK</p>
-    <h2 class="h-lg">Another container unloaded, <span class="red">another happy client.</span></h2>
-    <div class="grid2 work">
-      <article class="work-card reveal"><span class="tag">Furniture</span><h3>Complete villa furniture</h3><p>Sofas, dining sets, office furniture and pergolas, all in one container delivered to a luxury villa.</p></article>
-      <article class="work-card reveal"><span class="tag">Retail</span><h3>Sagar Supermarket</h3><p>Shelving, trolleys, freezers and checkout counters sourced and shipped for a full store fit-out.</p></article>
-      <article class="work-card reveal"><span class="tag">Hospitality</span><h3>Sreeman Convention Centre</h3><p>Banquet chairs, tables, stage lighting and décor for a large events venue.</p></article>
-      <article class="work-card reveal"><span class="tag">Office</span><h3>Smart office desks</h3><p>Height-adjustable desks and ergonomic chairs, imported with a one-piece minimum order.</p></article>
+    <span class="eyebrow reveal">— Recently delivered</span>
+    <h2 class="reveal">Another container unloaded, <span class="red">another happy client.</span></h2>
+    <div class="grid-4">
+      <article class="work reveal"><div class="work-top">🇨🇳 → 🇮🇳</div><h3>Complete villa furniture</h3><p>Sofas, dining sets, office furniture and pergolas, all in one container delivered to a luxury villa.</p><div class="chips2"><span>Full container</span><span>Door delivery</span></div></article>
+      <article class="work reveal"><div class="work-top red">🇨🇳 → 🇮🇳</div><h3>Sagar Supermarket</h3><p>Complete supermarket stock sourced from Yiwu over video calls and delivered to the client's warehouse.</p><div class="chips2"><span>Retail</span><span>Video sourcing</span></div></article>
+      <article class="work reveal"><div class="work-top dark2">🇨🇳 → 🇮🇳</div><h3>Sreeman Convention Centre</h3><p>Cots, beds, dining sets and office furniture for a convention venue, with better finish for the same budget.</p><div class="chips2"><span>Hospitality</span><span>Bulk order</span></div></article>
+      <article class="work reveal"><div class="work-top">🇨🇳 → 🇮🇳</div><h3>Smart office desks</h3><p>Motorised height-adjustable L-shaped desks, imported even as a single piece.</p><div class="chips2"><span>MOQ 1</span><span>30 days</span></div></article>
     </div>
   </div>
 </section>
 
 <!-- TESTIMONIALS -->
-<section class="sec alt" id="reviews">
+<section class="section soft">
   <div class="wrap">
-    <p class="eyebrow">— TESTIMONIALS</p>
-    <h2 class="h-lg">Heard from the people who <span class="red">made the trip.</span></h2>
-    <div class="grid3 quotes">
-      <blockquote class="quote reveal"><p>"I came to source LED screens and electronics. The Guangzhou and Shenzhen markets were easy to navigate, and hotels, food and travel were all taken care of."</p><footer><b>Rahul M.</b><span>Electronics retailer, Hyderabad</span></footer></blockquote>
-      <blockquote class="quote reveal"><p>"They inspected the factory before I paid a rupee. The furniture arrived exactly as the samples, and customs was handled end to end."</p><footer><b>Sana K.</b><span>Interior studio, Bengaluru</span></footer></blockquote>
-      <blockquote class="quote reveal"><p>"Having their own company in Shanghai made all the difference. Real prices, no middleman, and someone accountable for the whole order."</p><footer><b>Imran S.</b><span>Supermarket owner, Chennai</span></footer></blockquote>
+    <span class="eyebrow reveal">— Client stories</span>
+    <h2 class="reveal">Heard from the people <span class="red">who made the trip.</span></h2>
+    <div class="grid-3">
+      <blockquote class="quote reveal"><span class="qm">”</span><p>I came to source LED screens and electronics. The Guangzhou and Shenzhen markets were easy to navigate, and hotels, food and travel were all taken care of.</p><footer><b>Sai</b><span>Aerotrix startup · October</span></footer></blockquote>
+      <blockquote class="quote reveal"><span class="qm">”</span><p>Twelve days covering the Canton Fair and factories of my choice. Visa, guidance, Indian food every day. It felt like a personal trip, not a business tour.</p><footer><b>Mahender Reddy</b><span>Canton Fair trip 2026</span></footer></blockquote>
+      <blockquote class="quote reveal"><span class="qm">”</span><p>We picked our products on video calls, and the container came straight from Yiwu to our warehouse. The whole process was hassle-free.</p><footer><b>Sagar Supermarket</b><span>Yiwu</span></footer></blockquote>
     </div>
   </div>
 </section>
 
 <!-- BLOG -->
-<section class="sec" id="blog">
+<section class="section" id="blog">
   <div class="wrap">
-    <p class="eyebrow">— BLOG</p>
-    <h2 class="h-lg">Learn before you <span class="red">import.</span></h2>
-    <p class="sub">Practical guides on sourcing, shipping, customs and business ideas from China.</p>
-    <div class="grid3 posts">
-      <a class="post reveal" href="#"><span class="ph"></span><div class="pbody"><span class="meta">Guide · 8 min</span><h3>How to Import from China to India in 2026: A Step-by-Step Guide</h3></div></a>
-      <a class="post reveal" href="#"><span class="ph ph2"></span><div class="pbody"><span class="meta">Sourcing · 6 min</span><h3>Yiwu, Guangzhou or Foshan? Choosing the Right Chinese Market for Your Product</h3></div></a>
-      <a class="post reveal" href="#"><span class="ph ph3"></span><div class="pbody"><span class="meta">Furniture · 5 min</span><h3>Importing Furniture from China: Costs, MOQ and What to Check</h3></div></a>
+    <div class="row-between">
+      <div><span class="eyebrow reveal">— Import guides</span><h2 class="reveal">Learn before you import.</h2><p class="section-lead reveal">Practical guides on sourcing, shipping, customs and business ideas from China.</p></div>
+      <a href="#contact" class="btn btn-ghost btn-sm reveal view-all">View all articles →</a>
+    </div>
+    <div class="grid-3">
+      <article class="post reveal"><div class="post-top dark2"></div><div class="post-body"><div class="meta">Nov 2026 · 12 min read</div><h3>How to Import from China to India in 2026: A Step-by-Step Guide</h3><p>From getting your IEC to receiving the container at your door, here is the full import process explained in plain language for first-time importers.</p><a class="read-more" href="#contact">Read more →</a></div></article>
+      <article class="post reveal"><div class="post-top red"></div><div class="post-body"><div class="meta">Nov 2026 · 9 min read</div><h3>Yiwu, Guangzhou or Foshan? Choosing the Right Chinese Market for Your Product</h3><p>China has a different manufacturing hub for almost every industry. Going to the right one can cut your costs and save days of searching.</p><a class="read-more" href="#contact">Read more →</a></div></article>
+      <article class="post reveal"><div class="post-top red2"></div><div class="post-body"><div class="meta">Nov 2026 · 10 min read</div><h3>Importing Furniture from China: Costs, MOQ and What to Check</h3><p>Premium designs at a better price. Here is what villa owners, offices and hotels should know before importing furniture from Foshan.</p><a class="read-more" href="#contact">Read more →</a></div></article>
     </div>
   </div>
 </section>
 
 <!-- FAQ -->
-<section class="sec alt" id="faq">
+<section class="section soft" id="faq">
   <div class="wrap narrow">
-    <p class="eyebrow">— FAQ</p>
-    <h2 class="h-lg">Before you import.</h2>
-    <div class="faq" id="faq">
-      <details><summary>What is the minimum order quantity?<i></i></summary><p>Yes, for many products. Furniture like height-adjustable desks can be imported with a minimum order of one piece. Private-label products, such as car LED lights, usually start from around 500 units.</p></details>
-      <details><summary>How long does shipping take?<i></i></summary><p>Sea freight is typically 20–35 days port to port depending on the route, plus customs clearance. Air cargo is 5–8 days for urgent or high-value orders.</p></details>
-      <details><summary>Who handles customs and GST?<i></i></summary><p>We do. Documentation, duties, GST and clearance at the Indian port are all handled by our team, so there are no surprises when the ship lands.</p></details>
-      <details><summary>Do you inspect the factory before I pay?<i></i></summary><p>Always. Our on-ground team visits in person, checks licences, samples and capacity, and shares photo/video reports before any payment is made.</p></details>
+    <span class="eyebrow reveal">— Questions</span>
+    <h2 class="reveal">Before you import</h2>
+    <div class="faq reveal">
+      <details><summary>Can I import just one piece?<span class="pm">+</span></summary><p>Yes, for many products. Furniture like height-adjustable desks can be imported with a minimum order of one piece. Private-label products, such as car LED lights, usually start from around 500 units.</p></details>
+      <details><summary>How long does delivery take?<span class="pm">+</span></summary><p>Sea freight from China to India typically takes 3 to 6 weeks door to door depending on the port and product. Air cargo is faster for small, urgent orders.</p></details>
+      <details><summary>Do you handle customs and GST?<span class="pm">+</span></summary><p>Yes. We handle documentation, duties, GST and clearance at the Indian port, so your container is released without surprises.</p></details>
+      <details><summary>Do I need an Import Export Code (IEC)?<span class="pm">+</span></summary><p>For commercial imports, yes. It's a simple one-time registration and we guide you through getting one.</p></details>
+      <details><summary>Can I visit the factories myself?<span class="pm">+</span></summary><p>Absolutely. We run guided trips to the Canton Fair and factories, or you can send us the product and we handle everything remotely.</p></details>
+      <details><summary>What's the best business to start by importing from China?<span class="pm">+</span></summary><p>It depends on your market and budget. Electronics, furniture, lighting and supermarket goods are popular. Tell us your city and budget and we'll suggest options.</p></details>
     </div>
   </div>
 </section>
 
-<!-- CONTACT / CTA -->
-<section class="sec cta" id="contact">
-  <div class="wrap narrow center">
-    <h2 class="h-lg">Tell us what you want to import.<br><span class="red">We'll take it from there.</span></h2>
-    <p class="sub">Share the product and quantity. You'll get supplier options, landed cost and timelines, free of charge.</p>
-    <form class="quote-form" id="quoteForm">
-      <div class="row"><input type="text" name="name" placeholder="Your name" required><input type="text" name="phone" placeholder="WhatsApp number" required></div>
-      <div class="row"><input type="text" name="product" placeholder="Product (e.g. office desks)" required><input type="text" name="qty" placeholder="Quantity"></div>
-      <button type="submit" class="btn btn-dark big">Get a free sourcing quote <span class="ar">→</span></button>
-      <p class="formnote" id="formNote"></p>
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="eyebrow reveal">— Start importing</span>
+      <h2 class="reveal">Tell us what you want to import. <span class="red">We'll take it from there.</span></h2>
+      <p class="section-lead reveal">Share the product and quantity. You'll get supplier options, landed cost and timelines, free of charge.</p>
+      <ul class="contact-info reveal">
+        <li><span>Call or WhatsApp</span><b>+91 99897 24320</b></li>
+        <li><span>Instagram</span><b>@importnow.in</b></li>
+        <li><span>Offices</span><b>Hyderabad, India · Shanghai, China</b></li>
+      </ul>
+    </div>
+    <form class="quote-card reveal" id="quoteForm">
+      <h3>Get a free sourcing quote</h3>
+      <div class="f2"><label>Your name<input name="name" placeholder="Full name" required></label><label>City<input name="city" placeholder="e.g. Hyderabad"></label></div>
+      <label>What do you want to import?<select name="product"><option>Furniture &amp; interiors</option><option>Electronics &amp; tech</option><option>EV &amp; automotive</option><option>Lighting</option><option>Supermarket goods</option><option>Machinery</option><option>Something else</option></select></label>
+      <div class="f2"><label>Approx. quantity<input name="qty" placeholder="e.g. 1 container"></label><label>Budget<select name="budget"><option>Under ₹1 lakh</option><option>₹1–5 lakh</option><option>₹5–20 lakh</option><option>₹20 lakh+</option></select></label></div>
+      <label>Details<textarea name="details" rows="3" placeholder="Product, specs, reference photos or links"></textarea></label>
+      <button type="submit" class="btn btn-dark full">Send on WhatsApp</button>
+      <p class="form-note" id="formNote"></p>
     </form>
   </div>
 </section>
 
 <!-- FOOTER -->
 <footer class="footer">
-  <div class="wrap foot-grid">
-    <div>
-      <a href="#home" class="logo foot-logo">IMP<span class="o"><span></span></span>RTNOW</a>
-      <p class="foot-tag">Import directly from China to India — sourcing to doorstep, one accountable team.</p>
+  <div class="wrap footer-grid">
+    <div class="foot-brand">
+      <span class="logo foot-logo">IMP<span class="logo-o"></span>RTNOW</span>
+      <p>End-to-end imports from China to India: sourcing, factory inspection, shipping and customs. See the China factory, not just the price.</p>
     </div>
-    <div><h4>Company</h4><a href="#services">Services</a><a href="#how">How it works</a><a href="#trips">China trips</a><a href="#blog">Blog</a></div>
-    <div><h4>Industries</h4><a href="#industries">Furniture</a><a href="#industries">Electronics</a><a href="#industries">Lighting</a><a href="#industries">Machinery</a></div>
-    <div><h4>Contact</h4><a href="https://wa.me/910000000000">WhatsApp us</a><a href="mailto:hello@importnow.example">hello@importnow.example</a><span class="foot-reg">Shanghai Shengqiao Chain Trading Co., Ltd.</span></div>
+    <div><h5>Our services</h5><a href="#services">Product sourcing</a><a href="#services">Factory inspection</a><a href="#services">Quality control</a><a href="#services">Shipping &amp; logistics</a><a href="#services">Customs clearance</a></div>
+    <div><h5>What we import</h5><a href="#industries">Furniture &amp; interiors</a><a href="#industries">Electronics &amp; tech</a><a href="#industries">EV &amp; automotive</a><a href="#industries">Lighting</a><a href="#industries">Supermarket goods</a></div>
+    <div><h5>Get in touch</h5><a href="#contact">+91 99897 24320</a><a href="#contact">Hyderabad, Telangana</a><a href="#contact">Shanghai Shengqiao Chain Trading Co., Ltd.</a><a href="#contact">@importnow.in</a></div>
   </div>
-  <div class="wrap foot-bottom"><span>© 2026 ImportNow. Concept replica for assignment.</span><span>Built with HTML, CSS &amp; JS</span></div>
+  <div class="wrap foot-bottom"><span>© 2026 ImportNow. All rights reserved.</span><span>Concept design · process prepared for ImportNow</span></div>
 </footer>
 
-<a class="wa" href="https://wa.me/910000000000" aria-label="WhatsApp" target="_blank" rel="noopener">
-  <svg viewBox="0 0 24 24" width="26" height="26" fill="#fff"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.057 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.729-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.017-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+<a class="wa" href="https://wa.me/919989724320" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" fill="#fff"><path d="M16 3C9 3 3.5 8.5 3.5 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2.1c1.8 1 3.9 1.5 6 1.5 7 0 12.5-5.5 12.5-12.5S23 3 16 3zm0 22.7c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.4 1.2 1.2-4.3-.3-.4a10 10 0 0 1-1.6-5.5C5.4 9.6 10.1 5 16 5s10.6 4.6 10.6 10.5S21.9 25.7 16 25.7zm5.8-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.6 8.6 0 0 1-2.5-1.6 9.4 9.4 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4a3.6 3.6 0 0 0-1.1 2.6c0 1.6 1.1 3.1 1.3 3.3s2.3 3.5 5.5 4.9c2.7 1.2 3.3 1 3.9.9.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5s-.3-.3-.6-.4z"/></svg>
 </a>
 
 <script src="script.js"></script>
